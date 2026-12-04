@@ -1,30 +1,36 @@
-# Hola, soy Ramiro Mouro 👋
+### Hola, soy Ramiro Mouro 👋
 
-Soy **Programador de Videojuegos** egresado de la *Escuela Da Vinci* y estudiante de **Licenciatura en Sistemas** en la *Universidad Nacional de Lanús (UNLa)* (1.º año aprobado). Además, me estoy formando en desarrollo web dentro del programa *Programación Web Full Stack* de *Fundación Pescar*.
+**Software & Game Developer Trainee** con base en programación orientada a objetos, arquitectura de sistemas y desarrollo de entornos interactivos. Graduado en **Diseño y Programación de Simuladores Virtuales** (Escuela Da Vinci), estudiante de la **Licenciatura en Sistemas** (UNLa) y en formación en **Desarrollo Web Full Stack** (Centro Pescar).
 
-Actualmente busco mi primera oportunidad laboral en el sector IT (**Trainee / Junior**) en áreas como desarrollo de software, soporte técnico, administración de datos o proyectos de videojuegos.
+Gracias a mi dominio de la arquitectura de **C, C++ y C#**, cuento con facilidad para adaptarme rápidamente a distintos ecosistemas y lenguajes como **Python, SQL, JavaScript, Go o PHP**. Además, poseo fundamentos de **Assembly** (microcontroladores PIC16F628A) y experiencia práctica en armado de hardware, instalación de sistemas operativos y diagnóstico técnico.
 
----
-
-### 🛠️ Tecnologías y Herramientas
-
-* **Lenguajes de programación:** C, C++, C#, Python, SQL, Luau, Assembly (PIC16F84A / PIC16F28A) y bases sólidas de sintaxis tipo C (JavaScript, PHP, Go).
-* **Desarrollo de Videojuegos y Gráficos:** Unity (2022 / Unity 6, UI Toolkit, ScriptableObjects).
-* **Sistemas y Hardware:** Windows, armado y mantenimiento de PC, diagnóstico de hardware, instalación de sistemas operativos y redes básicas.
-* **Herramientas:** Git, Visual Studio, JetBrains Rider, OBS Studio.
+Integro herramientas de **Inteligencia Artificial** en mi flujo de trabajo con **criterio técnico y pensamiento crítico**: analizo, depuro y adapto el código generado para garantizar calidad, seguridad y coherencia arquitectónica sin perder comprensión del sistema.
 
 ---
 
-### 📂 Proyectos Destacados
+### 🛠️ Stack Técnico y Herramientas
 
+* **Lenguajes:** `C#` · `C++` · `C` · `Python` · `SQL` · `GDScript` · `Assembly (PIC16F628A)`
+* **Motores & Desarrollo:** `Unity (3D/2D)` · `Godot Engine` · `Git / GitHub`
+* **Sistemas & Infraestructura:** `Windows` · Armado y diagnóstico de hardware · Soporte técnico IT
+* **Enfoque de Ingeniería:** Programación Orientada a Objetos (POO), Estructuras de Datos, Arquitectura limpia e integración crítica de IA
+* **Idiomas:** Inglés Avanzado — **C1** *(Certificado por EF SET)*
+
+---
+
+### 🚀 Proyectos Destacados
+
+* **Arrange the Heaven** — Juego de aventura no euclidiano desarrollado en **Unity** y **C#** *(Proyecto Final — Escuela Da Vinci)*.
+* **Blockbuster** — Videojuego arcade estilo Arkanoid optimizado para Android en **Unity** y **C#** *(Proyecto Intermedio — Escuela Da Vinci)*.
 * **Cuidando a Katniss (Unity / Android):** Prototipo de juego mobile de cuidado virtual con persistencia de datos (`PlayerPrefs`), ciclos de audio continuos e interacción táctil.
 
 ---
 
-### 📫 Contacto
+### 📫 Contacto y Enlaces
 
-* 💼 **LinkedIn:** https://www.linkedin.com/in/ramiro-mouro-244b522b3/
-* 📧 **Email:** rarmouro@gmail.com
+* **LinkedIn:** [linkedin.com/in/ramiro-mouro-244b522b3](https://www.linkedin.com/in/ramiro-mouro-244b522b3/)
+* **Email:** rarmouro@gmail.com
+* **Ubicación:** Buenos Aires, Argentina *(Disponible para roles Trainee / Junior en Desarrollo de Software, Game Dev o Soporte IT)*
 
 <!--
 **Rarx7/Rarx7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
