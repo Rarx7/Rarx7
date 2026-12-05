@@ -18,11 +18,18 @@ Integro herramientas de **Inteligencia Artificial** en mi flujo de trabajo con *
 
 ---
 
-### 🚀 Proyectos Destacados
+### 🚀 Proyectos Destacados y Colaboraciones
 
-* **Arrange the Heaven** — Juego de aventura no euclidiano desarrollado en **Unity** y **C#** *(Proyecto Final — Escuela Da Vinci)*.
-* **Blockbuster** — Videojuego arcade estilo Arkanoid optimizado para Android en **Unity** y **C#** *(Proyecto Intermedio — Escuela Da Vinci)*.
-* **Cuidando a Katniss (Unity / Android):** Prototipo de juego mobile de cuidado virtual con persistencia de datos (`PlayerPrefs`), ciclos de audio continuos e interacción táctil.
+- **Arrange the Heaven** — Juego de aventura no euclidiano en **Unity** y **C#** *(Proyecto Final — Escuela Da Vinci)*.
+  - *Rol:* Programación de inteligencia artificial (IA) de enemigos implementando **HTN (Hierarchical Task Networks)**, gestor de audio, flujo de tutorial, sistema de dialogo, diseño de niveles y sistemas generales de gameplay.
+- **Haters Hunter** — Juego de simulación y puzzles estilo moderador de streamer en **Unity** y **C#** *(Proyecto Intermedio — Escuela Da Vinci)*.
+  - *Rol:* Implementación de lectura y selección aleatoria de datos (usuarios, comentarios y eventos) desde archivos JSON/Excel integrando un parser existente del equipo.
+- **Back In The Woods** — Juego de terror y fantasía inspirado en *Inside* ambientado en el universo de Winnie Pooh, desarrollado en **Unity** y **C#** *(Proyecto Intermedio — Escuela Da Vinci)*.
+  - *Rol:* Arquitectura de movimiento e IA principal de enemigos mediante máquinas de estados finitos (FSM); mecánicas de físicas para agarrar, lanzar y empujar objetos pesados; sistemas de audio, interacción y diálogos, diseño de niveles/puzzles (*Game Design*), composición de música original y sistemas generales de gameplay.
+- **Blockbuster** — Videojuego arcade estilo *Arkanoid* optimizado para Android en **Unity** y **C#** *(Proyecto Intermedio — Escuela Da Vinci)*.
+ - *Rol:* Implementación de *Game Feel* y efectos visuales (*Trails*), lógica y comportamiento de bloques/ladrillos, sistema de sonido y mecánicas generales de gameplay.
+- **Cuidando a Katniss** — Prototipo de juego mobile de cuidado virtual en **Unity** y **C#** *(Proyecto Personal)*.
+  - *Rol:* Diseño, arquitectura e integración completa mediante desarrollo asistido por IA (Gemini), aplicando criterio técnico propio para la persistencia de datos (`PlayerPrefs`), ciclos de audio continuos e interacción táctil.
 
 ---
 
