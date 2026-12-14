@@ -1,3 +1,16 @@
+<br></br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs" alt="C#" height="48">&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="48">&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=c" alt="C" height="48">&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" height="48">&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=godot" alt="Godot" height="48">&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=unity" alt="Unity" height="48">&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" height="48">&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="48">
+</p>
+<br></br>
+
 ### Hola, soy Ramiro Mouro 👋
 
 **Software & Game Developer Trainee** con base en programación orientada a objetos, arquitectura de sistemas y desarrollo de entornos interactivos. Graduado en **Diseño y Programación de Simuladores Virtuales** (Escuela Da Vinci), estudiante de la **Licenciatura en Sistemas** (UNLa) y en formación en **Desarrollo Web Full Stack** (Centro Pescar).
